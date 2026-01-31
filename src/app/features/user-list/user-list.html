@@ -1,0 +1,25 @@
+<div class="row">
+  <div class="col-12">
+    <h2>User List</h2>
+
+    <table class="table table-striped">
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Name</th>
+          <th>Email</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        @for (item of users; track item.id) {
+          <tr>
+            <td>{{ item.id }}</td>
+            <td>{{ item.name }}</td>
+            <td>{{ item.email }}</td>
+          </tr>
+        }
+      </tbody>
+    </table>
+  </div>
+</div>
